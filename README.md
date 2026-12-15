@@ -5,7 +5,7 @@
 
 ![라벨링 화면](screenshots/01_labeling.png)
 
-> 실제 데이터는 사내 보안 상 더미 데이터로 대체합니다.
+> 회사 데이터 보안 정책에 따라 실제 업무에 사용한 사진은 쓰지 않았습니다. 스크린샷의 항공사진은 USDA Farm Service Agency의 NAIP(National Agriculture Imagery Program)에서 받아왔습니다.
 
 ---
 
